@@ -55,7 +55,7 @@ const theme = createTheme({
     MuiButton: {
       styleOverrides: {
         root: {
-          borderRadius: '24px',
+          borderRadius: '8px',
           padding: '8px 24px',
           textTransform: 'none',
         },
@@ -65,7 +65,8 @@ const theme = createTheme({
       styleOverrides: {
         root: {
           borderRadius: '12px',
-          boxShadow: '0px 4px 12px rgba(0, 0, 0, 0.1)',
+          boxShadow: 'none',
+          border: '1px solid rgba(46, 59, 85, 0.12)',
         },
       },
     },

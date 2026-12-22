@@ -26,7 +26,6 @@ function TopAppBar() {
           sx={{
             flexGrow: 1,
             fontWeight: 500,
-            letterSpacing: '0.1em',
             color: theme.palette.lightSand.main,
           }}
         >

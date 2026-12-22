@@ -23,8 +23,8 @@ fun LoginScreen(
     googleSignInClient: GoogleSignInClient,
     onLoginSuccess: () -> Unit,
     onRegisterClick: () -> Unit,
-    defaultEmail: String = "medowael91@gmail.com",
-    defaultPassword: String = "messi12345"
+    defaultEmail: String = "",
+    defaultPassword: String = ""
 ) {
     val launcher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.StartActivityForResult()

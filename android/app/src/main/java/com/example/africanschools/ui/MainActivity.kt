@@ -62,8 +62,8 @@ Scaffold(
                         }
                     }
                 },
-                defaultEmail = "medowael91@gmail.com",
-                defaultPassword = "messi12345"
+                defaultEmail = "",
+                defaultPassword = ""
             ) 
         }
         composable("home") { HomeScreen() }

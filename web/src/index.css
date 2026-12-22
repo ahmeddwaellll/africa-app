@@ -9,8 +9,3 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
-
-/* Custom Styles */
-.MuiBottomNavigationAction-root {
-  minWidth: 50px !important; /* Adjust as needed */
-}
